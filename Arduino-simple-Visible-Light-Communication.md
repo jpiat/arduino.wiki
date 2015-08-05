@@ -25,3 +25,26 @@ In this demo the voltage of the LED is captured by the ADC four time faster than
 ## Frame format 
 
 To help with the synchronization of the receiver and emitter, the data to send is encapsulated into a frame. This frame is composed of a synchronization preamble (0x55) that helps to compute the binarization threshold. A 0x5D then breaks the synchronization, and a STX (0x02) symbol indicate the start of the frame. A sequence of maximum 32 bytes then follows and a ETX (0x03) ends the transmission. This naive frames helps with synchronization recovery but a better frame model would be to add a CRC for error detection in the frame.
+
+
+## Performances
+
+The code was tested with multiple configurations
+
+Blue clear LED : communication speed ~600bit/s, communication distance ~7cm
+Red clear ultra-bright LED : communication speed ~600bit/s, communication distance ~30cm
+RGB led with only red channel used on reception : communication speed ~600bit/s, communication distance ~4cm
+
+Performance greatly depends on the following. 
+
+* Max achievable bitrate depends on LED quality for emission and reception (parasitic parallel capacitor)
+* Distance depends on emitter/receiver alignment if the LED is focused. A highly focused LED will allow greater distance of communication but will require proper alignment of receiver and emitter.
+* 5050 RGB LED does not have a highly focused beam resulting in short distance of communication
+
+## How to improve
+
+Use amplifier circuit on receiver LED
+Use MOSFETs to drive the emitting LED to achieve higher emission power
+Add CRC code to the data frame for error control
+Test higher bit-rate (could work depending on the LED and if a amplifier circuit is used on the LED)
+Use the three channel of a RGB LED to encode data (can achieve 3x the bandwidth)
