@@ -41,6 +41,8 @@ Performance greatly depends on the following.
 * Distance depends on emitter/receiver alignment if the LED is focused. A highly focused LED will allow greater distance of communication but will require proper alignment of receiver and emitter.
 * 5050 RGB LED does not have a highly focused beam resulting in short distance of communication
 
+
+![Image of the RGB LED test setup with arduino mini pro. Only the top module can be used as a receiver.](https://raw.githubusercontent.com/jpiat/arduino/master/images/VLC_RGB_setup.jpg)
 ## How to improve
 
 Use amplifier circuit on receiver LED
