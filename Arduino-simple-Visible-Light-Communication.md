@@ -43,6 +43,9 @@ Performance greatly depends on the following.
 
 
 ![Image of the RGB LED test setup with arduino mini pro. Only the top module can be used as a receiver.](https://raw.githubusercontent.com/jpiat/arduino/master/images/VLC_RGB_setup.jpg)
+_Image of the RGB LED test setup using arduino pro Mini (clone). Only the top module can be used as a receiver._
+
+
 ## How to improve
 
 Use amplifier circuit on receiver LED
