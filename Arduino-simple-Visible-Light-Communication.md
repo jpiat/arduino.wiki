@@ -48,8 +48,8 @@ _Image of the RGB LED test setup using arduino pro Mini (clone). Only the top mo
 
 ## How to improve
 
-Use amplifier circuit on receiver LED
-Use MOSFETs to drive the emitting LED to achieve higher emission power
-Add CRC code to the data frame for error control
-Test higher bit-rate (could work depending on the LED and if a amplifier circuit is used on the LED)
-Use the three channel of a RGB LED to encode data (can achieve 3x the bandwidth)
+* Use amplifier circuit on receiver LED
+* Use MOSFETs to drive the emitting LED to achieve higher emission power
+* Add CRC code to the data frame for error control
+* Test higher bit-rate (could work depending on the LED and if a amplifier circuit is used on the LED)
+* Use the three channel of a RGB LED to encode data (can achieve 3x the bandwidth)
