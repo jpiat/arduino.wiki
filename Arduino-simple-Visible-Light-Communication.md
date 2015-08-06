@@ -1,9 +1,10 @@
 Visible Light Communication (VLC) is a way to transfer data using visible light. There are multiple application such as
 * Data streaming
 * Positioning
+* Wireless communication with a defined area (data communication is limited to the emitting light cone)
 
 This example uses VLC basic principles to create a low performance simplex communication between two arduinos using only
-* Two LED (either red, green, blue not white)
+* Two clear LED (either red, green, blue not white), RED proved to be the best option
 * A 1Mohm resistor
 * A 120 ohm resistor
 
@@ -11,7 +12,7 @@ This example uses VLC basic principles to create a low performance simplex commu
 
 ## Emitter side
 
-In VLC its not possible to just serialize the data to transfer and use each serial bit to drive a light source. Doing so would result in a variation of the light source that can be seen with the naked eye and even with fast transmitting speed. A simple way to encode the data bits that does not affect the perceived lighting is Manchester encoding of the bits. In Manchester encoding a bit is not represented as a steady state of the signal but with a variation. For example a bit with value one will be encoded by the signal going from the low state to the high state and a zero will be encoded by a signal going from the high state to the low state. For a light source this mean that if the light quantity averaged over a period of time will no vary over time (for a light source blinking faster than 25Hz, the eye acts as a low-pass filter that averaged the light quantity).
+In VLC its not possible to just serialize the data to transfer and use each serial bit to drive a light source. Doing so would result in a variation of the light source that can be seen with the naked eye and even with fast transmitting speed (and perceived light intensity would depend on the data). A simple way to encode the data bits that does not affect the perceived lighting is Manchester encoding of the bits. In Manchester encoding a bit is not represented as a steady state of the signal but as a variation. For example a bit with value one will be encoded by the signal going from the low state to the high state and a zero will be encoded by the signal going from the high state to the low state. For a light source this mean that the light quantity averaged over a period of time will no vary over time (for a light source blinking faster than 25Hz, the eye acts as a low-pass filter that average the light quantity).
 
 In this demo the data to send is a just serialized (with a start and a stop bit) and Manchester encoded to drive the LED. As a consequence the LED appears to be ON all the time for the user. The data is sent with a symbol rate of ? which correspond to a bit rate of ?.
 
