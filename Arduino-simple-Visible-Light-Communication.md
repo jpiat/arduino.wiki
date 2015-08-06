@@ -31,15 +31,16 @@ To help with the synchronization of the receiver and emitter, the data to send i
 
 The code was tested with multiple configurations
 
-Blue clear LED : communication speed ~600bit/s, communication distance ~7cm
-Red clear ultra-bright LED : communication speed ~600bit/s, communication distance ~30cm
-RGB led with only red channel used on reception : communication speed ~600bit/s, communication distance ~4cm
+* Blue clear LED : communication speed ~600bit/s, communication distance ~7cm
+* Red clear ultra-bright LED : communication speed ~600bit/s, communication distance ~30cm
+* RGB led with only red channel used on reception : communication speed ~600bit/s, communication distance ~4cm
 
 Performance greatly depends on the following. 
 
 * Max achievable bitrate depends on LED quality for emission and reception (parasitic parallel capacitor)
 * Distance depends on emitter/receiver alignment if the LED is focused. A highly focused LED will allow greater distance of communication but will require proper alignment of receiver and emitter.
 * 5050 RGB LED does not have a highly focused beam resulting in short distance of communication
+* Diffused LED won't work at all
 
 
 ![Image of the RGB LED test setup with arduino mini pro. Only the top module can be used as a receiver.](https://raw.githubusercontent.com/jpiat/arduino/master/images/VLC_RGB_setup.jpg)
