@@ -1,3 +1,6 @@
+
+**The code for the emitter and receiver can be found at [https://github.com/jpiat/arduino](https://github.com/jpiat/arduino). **
+
 Visible Light Communication (VLC) is a way to transfer data using visible light. There are multiple application such as
 * Data streaming :  Use your ceiling lights to stream music/video to your devices
 * Positioning : Each ceiling light of a building transmit its own position, it becomes easy for the receiver to determine where it is in the building (cheap and easy)
