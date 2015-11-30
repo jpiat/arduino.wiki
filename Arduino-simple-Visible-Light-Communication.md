@@ -38,6 +38,7 @@ The code was tested with multiple configurations
 * Blue clear LED : communication speed ~600bit/s, communication distance ~7cm
 * Red clear ultra-bright LED : communication speed ~600bit/s, communication distance ~30cm
 * RGB led with only red channel used on reception : communication speed ~600bit/s, communication distance ~4cm
+* 1 Watt RGB led bulb : Communication ~1kbit/s, communication distance ~3m line of sight (with receiver properly oriented).
 
 Performance greatly depends on the following. 
 
@@ -50,6 +51,7 @@ Performance greatly depends on the following.
 ![Image of the RGB LED test setup with arduino mini pro. Only the top module can be used as a receiver.](https://raw.githubusercontent.com/jpiat/arduino/master/images/VLC_RGB_setup.jpg)
 _Image of the RGB LED test setup using arduino pro Mini (clone). Only the top module can be used as a receiver._
 
+![Modified 1W RGB bulb for control by pro mini](https://raw.githubusercontent.com/jpiat/arduino/master/images/rgb_1w_bulb.jpg)
 
 ## How to improve
 
