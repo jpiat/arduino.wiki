@@ -52,6 +52,7 @@ Performance greatly depends on the following.
 _Image of the RGB LED test setup using arduino pro Mini (clone). Only the top module can be used as a receiver._
 
 ![Modified 1W RGB bulb for control by pro mini](https://raw.githubusercontent.com/jpiat/arduino/master/images/rgb_1w_bulb.jpg)
+_Image of the emitter pro mini driving a modified RGB 1 watt led bulb
 
 ## How to improve
 
