@@ -11,6 +11,19 @@ This example uses VLC basic principles to create a low performance simplex commu
 * A 1Mohm resistor
 * A 120 ohm resistor
 
+#Using the demo
+
+On the emitter side, you'll need a LED connected in series with the 120ohm current limiting resistor between digital output 2 of the arduino and GND.
+On the receiver side you'll need to have a a LED with the anode connected to Analog input 3 of the arduino and cathode connected to GND. You'll need to put the 1Mohm resistor in parallel with the diode.
+
+Load the receiver code on the receiving arduino and emitter code on the emitter arduino. In default mode the emitter will emit "Hello World N " with N counting. To see the received character, opens an arduino terminal for the receiver at 115200bauds and try to align the emitter and receiver. Once aligned you should see the aforementioned sentence in the console.
+
+The emitter can also be configured to output chars received on its serial port by uncommenting the line :
+
+//#define TRANSMIT_SERIAL
+
+In this mode, the transmitter will send the character sent through the serial port in packet of 32 bytes or whenever it encounter the character '\n'.
+
 # Demo underlying concepts
 
 ## Emitter side
